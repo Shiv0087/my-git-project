@@ -1,2 +1,4 @@
-"console.log('Hello, Git!');" 
-"console.log('Welcome to my project!');" 
+function greet() { 
+  console.log('Hello Git!'); 
+} 
+greet(); 
